@@ -1,0 +1,56 @@
+{
+    "data": {
+        "data_sign": "Augsburg",
+        "diffusion_sign": false,
+        "patch_size": 7,
+        "test_ratio": 0.9,
+        "batch_size":128,
+        "num_classes": 7,
+        "pca": 32,
+        "dim_heads": 64,
+        "spectral_size": 32,
+        "perclass": 10,
+        "sample": 1,
+        "weight": "ss",
+        "ratio":10,
+        "spe_ratio":10
+    },
+    "net": {
+        "trainer": "guided_contra_cross_transformer",
+        "net_type": "just_pixel",
+        "mlp_head_dim": 64,
+        "depth": 4,
+        "dim": 32,
+        "heads":8,
+        "conv3d_kernal_size": [
+            3,
+            3,
+            3
+        ],
+        "conv3d_padding": [
+            2,
+            1,
+            1
+        ],
+         "embed_dim": 32,
+         "context_lenth": 77,
+         "vocab_size": 50000,
+         "transformer_width": 120,
+         "transformer_heads": 12,
+         "transformer_layers": 12,
+         "inter_channels":32
+    },
+    "train": {
+        "pretrain_epochs": 100,
+        "contra_epochs": 200,
+        "epochs": 200,
+        "lr": 0.001,
+        "weight_decay": 0,
+        "use_unlabel":false,
+        "weight": 0.1,
+        "temp": 10
+    },
+    "aug": {
+        "type": "Multi"
+    }
+}
